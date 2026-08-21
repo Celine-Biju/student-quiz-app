@@ -1,0 +1,32 @@
+[
+  {
+    "question": "What does OOP stand for?",
+    "options": ["Object Oriented Programming", "Online Output Processing", "Ordered Object Protocol", "Open Operation Programming"],
+    "answer": "Object Oriented Programming",
+    "explanation": "OOP is a programming paradigm based on objects that contain data and methods."
+  },
+  {
+    "question": "Which keyword is used to define a function in Python?",
+    "options": ["function", "def", "func", "define"],
+    "answer": "def",
+    "explanation": "'def' is used to define a function in Python, e.g. def my_function():"
+  },
+  {
+    "question": "What data type is the result of: 7 // 2 in Python?",
+    "options": ["float", "int", "str", "bool"],
+    "answer": "int",
+    "explanation": "'//' is floor division; dividing two ints gives an int result (3)."
+  },
+  {
+    "question": "Which of these is a mutable data type in Python?",
+    "options": ["tuple", "string", "list", "int"],
+    "answer": "list",
+    "explanation": "Lists can be changed after creation (append, remove, etc.), unlike tuples or strings."
+  },
+  {
+    "question": "What is the output of: print(type([]))?",
+    "options": ["<class 'list'>", "<class 'array'>", "<class 'tuple'>", "<class 'dict'>"],
+    "answer": "<class 'list'>",
+    "explanation": "Square brackets [] create a list object in Python."
+  }
+]
